@@ -56,7 +56,7 @@ Todas las máquinas están en la red interna de VirtualBox `red_interna_rafael` 
 ### 2.1. Despliegue
 
 ```bash
-git clone https://github.com/rcalvor05/WordPress-4-capas-Rafael-Calvo-Romero.git CMS-4-capas
+git clone https://github.com/rcalvor05/Instalacion-de-CMS-en-arquitectura-de-4-capas-en-alta-disponibilidad.git CMS-4-capas
 cd CMS-4-capas
 vagrant up
 ```
