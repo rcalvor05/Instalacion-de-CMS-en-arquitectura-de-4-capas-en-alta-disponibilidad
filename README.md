@@ -2,8 +2,6 @@
 
 Rafael Calvo Romero - 2.º ASIR
 
-**Screencast:** PENDIENTE DE ENLAZAR
-
 ## Índice
 
 1. [Introducción](#1-introducción)
